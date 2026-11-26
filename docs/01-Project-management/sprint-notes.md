@@ -3,12 +3,12 @@
 Short record of each sprint: goal, what was delivered, problems, and the retrospective.
 These notes are the evidence that the Scrum process was followed.
 
-## Sprint 0 – Conception (Phase 1)
+## Sprint 0 – Conception (Phase 1, submitted 24 Jul 2026)
 
 **Goal:** Concept, requirements and architecture approved.
 **Delivered:** Project profile, requirements, glossary, context diagram, building-block view
 (Phase 1 submission).
-**Review (tutor feedback):** Project, target group, risks and agile approach accepted.
+**Review (tutor feedback, 27 Jul 2026):** Project, target group, risks and agile approach accepted.
 Improvements requested: agile project plan with work packages and estimates, measurable NFRs
 without solution details, UML component diagram, rationale for the technology stack, concrete test
 cases, alphabetical glossary. → addressed in WP1 (see [phase-1-feedback.md](phase-1-feedback.md)).
@@ -16,12 +16,12 @@ cases, alphabetical glossary. → addressed in WP1 (see [phase-1-feedback.md](ph
 - *Keep:* clear problem statement and target group.
 - *Improve:* separate requirements (what) from design (how); make every NFR testable.
 
-## Sprint 1 – Foundation
+## Sprint 1 – Foundation (16 – 17 Sep 2026)
 
 **Goal:** A student can register, sees her life phases, and logs income and expenses in any
 currency with frozen rates.
 
-### Step 1 – Skeleton
+### Step 1 – Rework and skeleton (10 – 15 Sep 2026)
 - Repository structure, Docker Compose (frontend, backend, db), GitHub Actions CI.
 - Complete database schema as Alembic migration `0001_initial` (data model approved before coding).
 - Master data seed: 37 currencies, 46 countries, 52 categories, fallback exchange rates.
@@ -66,7 +66,7 @@ case of a remittance (same data, sent = received).
 - *Improve in Sprint 2:* keep one scripted browser run per sprint; decide rules (e.g. which rate a
   transfer uses) in an ADR *before* coding.
 
-## Sprint 2 – Money flows
+## Sprint 2 – Money flows (12 – 27 Oct 2026)
 
 **Goal:** Money flows work end-to-end: transfers, monthly target, loans with part-payments and
 wallet runway.
@@ -105,7 +105,7 @@ Sprint goal **met**. Accepted stories: US-07, US-08, US-09, US-10, US-11, US-12 
 - *Improve in Sprint 3:* every API error now rolls back the database session; the 360 px check runs
   on every page automatically in the browser script.
 
-## Sprint 3 – Insight and release
+## Sprint 3 – Insight and release (10 – 17 Nov 2026)
 
 **Goal:** Insight and release: reports, dashboard, demo data, cloud deployment and Phase 2
 documents.

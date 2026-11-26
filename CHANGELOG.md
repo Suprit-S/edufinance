@@ -3,7 +3,7 @@
 All notable changes are documented here. Format: [Keep a Changelog](https://keepachangelog.com/),
 versioning: [Semantic Versioning](https://semver.org/).
 
-## [0.3.0] – Sprint 3: insight and release
+## [0.3.0] – 2026-11-10 – Sprint 3: insight and release
 
 ### Added
 - Reports for a month, year, life phase or the whole journey: earned, spent, net, top categories,
@@ -31,7 +31,7 @@ versioning: [Semantic Versioning](https://semver.org/).
 ### Removed
 - "Coming soon" placeholder page and component (all pages now exist).
 
-## [0.2.0] – Sprint 2: money flows
+## [0.2.0] – 2026-10-12 – Sprint 2: money flows
 
 ### Added
 - Remittances between own wallets, from outside and to outside, with effective rate, market rate,
@@ -49,7 +49,7 @@ versioning: [Semantic Versioning](https://semver.org/).
 - Every API error rolls back the database session (no half-saved changes).
 - Wide tables scroll inside their card on phones.
 
-## [0.1.0] – Sprint 1: foundation
+## [0.1.0] – 2026-09-16 – Sprint 1: foundation
 
 ### Added
 - Registration, login, logout with token revocation, password change, profile edit (`/api/auth/*`, `/api/me`).
@@ -68,7 +68,7 @@ versioning: [Semantic Versioning](https://semver.org/).
 ### Changed
 - Development JWT secret lengthened to ≥ 32 bytes (HMAC recommendation).
 
-## [0.0.1] – Skeleton
+## [0.0.1] – 2026-09-10 – Skeleton
 
 ### Added
 - Project skeleton: Docker Compose (frontend, backend, db), GitHub Actions CI.

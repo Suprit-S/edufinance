@@ -2,7 +2,18 @@
 
 Every framework, library and tool used, with the version, a link and the reason it was chosen over
 alternatives. Versions are pinned in `backend/requirements.txt` and `frontend/package-lock.json`.
-The overall decision is recorded in [ADR-0001](adr/0001-technology-stack.md).
+The overall decision is recorded in [ADR-0001](adr/0001-technology-stack.md), hosting in
+[ADR-0010](adr/0010-hosting.md).
+
+## Key decisions and alternatives
+
+| Decision | Chosen | Alternatives | Why |
+|---|---|---|---|
+| Backend language and framework | Python with Flask | Java with Spring Boot; Node.js with Express | Spring Boot is very robust but needs much more setup and code for a one-person project. Node.js would use the same language as the frontend, but JavaScript numbers are floating point, so money needs extra libraries, while Python has exact decimals built in. Flask instead of Django, because Django's templates and admin are not needed with a React frontend. |
+| Frontend | React | Angular; Vue | Angular is a complete framework, but heavier and harder to learn for a small app. Vue would also have worked. React has the larger choice of testing and chart libraries. |
+| Database | PostgreSQL | MySQL; MongoDB | Financial data is relational (users, wallets, transactions, loans) and needs transactions and constraints, so MongoDB without a fixed schema does not fit. MySQL would work, but PostgreSQL has stricter checks and an exact NUMERIC type. |
+| Hosting | Azure for Students | AWS; Google Cloud; Render | The AWS and Google Cloud free offers require a credit card. Render's free plan puts the app to sleep after inactivity, so the tutor would wait for a cold start. Azure for Students gives free credit without a credit card, and the virtual machine runs the same Docker setup as on my laptop. |
+| Deployment | Docker Compose | Manual installation; Kubernetes | A manual installation would need Python, Node.js and PostgreSQL in the right versions on every machine. Kubernetes is made for many servers and is far too complex for one virtual machine. With Docker Compose the whole system starts with one command. |
 
 ## Backend (Python 3.12)
 

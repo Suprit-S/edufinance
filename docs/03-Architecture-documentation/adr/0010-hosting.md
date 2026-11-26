@@ -13,10 +13,13 @@ lose its database in that time. Budget: free.
 | **Azure for Students – Linux VM + Docker Compose** | Free credit without credit card for students; always on; identical to local setup | VM administration (updates, firewall) |
 | Render (web service) + Neon (Postgres) | No server administration | Free web services sleep after 15 min idle (cold start); two providers; compose file not used in production |
 | Render free Postgres | Simple | Free database expires after 30 days – unacceptable for grading |
-| AWS / GCP free tiers | Mature | Require a credit card; free tier limits are complex |
+| AWS (EC2 free tier) | Market leader, mature services | Requires a credit card; free tier limits are complex |
+| Google Cloud (e2-micro free tier) | Always-free small VM | Requires a credit card; free VM only in US regions |
 
 ## Decision
-Azure for Students, one small Ubuntu VM (B-series) running the same `docker-compose.yml`, with a
+Azure for Students, because it is the only option that is free without a credit card **and**
+keeps the application always on with the same Docker Compose setup as on the developer laptop.
+The setup is one small Ubuntu VM (B-series) running the same `docker-compose.yml`, with a
 reverse proxy (Caddy) for automatic HTTPS. A budget alert protects the credit. Render + Neon is the
 documented fallback.
 

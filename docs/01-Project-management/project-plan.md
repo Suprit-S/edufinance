@@ -70,14 +70,14 @@ documentation:
 
 ## 3. Milestones
 
-| Milestone | Content | Status |
-|---|---|---|
-| M1 – Concept approved | Phase 1 submitted and accepted by the tutor | ✅ |
-| M2 – Release v0.1.0 | Skeleton + Sprint 1: accounts, phases, wallets, transactions, FX | ✅ |
-| M3 – Release v0.2.0 | Sprint 2: remittances, monthly plan, target, loans, runway | ✅ |
-| M4 – Release v0.3.0 | Sprint 3: reports, dashboard, demo data, deployment | ✅ live on Azure |
-| M5 – Phase 2 submission | Composite PDF + written explanation | ⏳ |
-| M6 – Phase 3 submission | Final product, abstract, ZIP folder, v1.0.0 (after tutor feedback) | ⏳ |
+| Milestone | Date | Content | Status |
+|---|---|---|---|
+| M1 – Concept approved | 24 Jul 2026 (submitted), 27 Jul 2026 (feedback) | Phase 1 submitted and accepted by the tutor | Done |
+| M2 – Release v0.1.0 | 16 Sep 2026 | Skeleton + Sprint 1: accounts, phases, wallets, transactions, FX | Done |
+| M3 – Release v0.2.0 | 12 Oct 2026 | Sprint 2: remittances, monthly plan, target, loans, runway | Done |
+| M4 – Release v0.3.0 | 10 Nov 2026 | Sprint 3: reports, dashboard, demo data, deployment | Done, live on Azure |
+| M5 – Phase 2 submission | 19 Nov 2026 (submitted), 23 Nov 2026 (feedback) | Composite document + written explanation | Done |
+| M6 – Phase 3 submission | after Phase 2 feedback | Final product, abstract, ZIP folder, v1.0.0 | Open |
 
 ## 4. Product backlog (user stories)
 
@@ -128,13 +128,14 @@ Acceptance criteria for every story are listed in [requirements.md](../02-Requir
 
 Sprints run one after the other; each one ends with a tested, tagged release.
 
-| Sprint | Sprint goal | Work packages |
-|---|---|---|
-| Sprint 0 (Phase 1) | Concept, requirements and architecture approved | Phase 1 |
-| Sprint 1 | A student can register, sees her life phases, and logs income and expenses in any currency with frozen rates. | WP1–WP4 |
-| Sprint 2 | Money flows work end-to-end: transfers, monthly target, loans with part-payments and wallet runway. | WP5–WP8 |
-| Sprint 3 | Insight and release: reports, dashboard, demo data, cloud deployment and Phase 2 documents. | WP9–WP12 |
-| Sprint 4–5 (after Phase 2 feedback) | Polish, technical debt, final abstract (Phase 3) | – |
+| Sprint | Dates | Sprint goal | Work packages |
+|---|---|---|---|
+| Sprint 0 (Phase 1) | until 24 Jul 2026 | Concept, requirements and architecture approved | Phase 1 |
+| Rework and skeleton | 10 – 15 Sep 2026 | Phase 1 documents revised after the feedback, project skeleton | WP1 |
+| Sprint 1 | 16 – 30 Sep 2026 | A student can register, sees her life phases, and logs income and expenses in any currency with frozen rates. | WP2–WP4 |
+| Sprint 2 | 12 – 27 Oct 2026 | Money flows work end-to-end: transfers, monthly target, loans with part-payments and wallet runway. | WP5–WP8 |
+| Sprint 3 | 10 – 17 Nov 2026 | Insight and release: reports, dashboard, demo data, cloud deployment and Phase 2 documents. | WP9–WP12 |
+| Sprint 4–5 (Phase 3) | after Phase 2 feedback | Polish, technical debt, final abstract | – |
 
 ## 7. Risks
 

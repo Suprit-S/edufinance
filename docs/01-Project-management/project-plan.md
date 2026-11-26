@@ -73,9 +73,9 @@ documentation:
 | Milestone | Date | Content | Status |
 |---|---|---|---|
 | M1 – Concept approved | 24 Jul 2026 (submitted), 27 Jul 2026 (feedback) | Phase 1 submitted and accepted by the tutor | Done |
-| M2 – Release v0.1.0 | 16 Sep 2026 | Skeleton + Sprint 1: accounts, phases, wallets, transactions, FX | Done |
-| M3 – Release v0.2.0 | 12 Oct 2026 | Sprint 2: remittances, monthly plan, target, loans, runway | Done |
-| M4 – Release v0.3.0 | 10 Nov 2026 | Sprint 3: reports, dashboard, demo data, deployment | Done, live on Azure |
+| M2 – Release v0.1.0 | 30 Sep 2026 | Skeleton + Sprint 1: accounts, phases, wallets, transactions, FX | Done |
+| M3 – Release v0.2.0 | 27 Oct 2026 | Sprint 2: remittances, monthly plan, target, loans, runway | Done |
+| M4 – Release v0.3.0 | 17 Nov 2026 | Sprint 3: reports, dashboard, demo data, deployment | Done, live on Azure |
 | M5 – Phase 2 submission | 19 Nov 2026 (submitted), 23 Nov 2026 (feedback) | Composite document + written explanation | Done |
 | M6 – Phase 3 submission | after Phase 2 feedback | Final product, abstract, ZIP folder, v1.0.0 | Open |
 
